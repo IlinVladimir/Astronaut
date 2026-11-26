@@ -17,6 +17,5 @@ def plot_sampling_period_hist(time):
     plt.xlabel('Время, с')
     plt.ylabel('Количество измерений')
     plt.hist(sampling_periods)
-    plt.xlim(0, 0.06)
-    plt.savefig('rc-plot.png, dpi = 300')
+    plt.xlim(0, 3)
     plt.show()
